@@ -16,12 +16,18 @@
   </svg>
 
   <header class="nav">
-    <a class="logo" href="#home" aria-label="Home">PNV</a>
+    <a class="logo" href="#home" aria-label="Home">Portfolio</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu" aria-label="Main">
-      <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
-      <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#hobbies">Hobbies</a>
-      <a href="#contact">Contact</a>
+     <a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#internships">Internships</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certifications">Certifications</a>
+<a href="#hobbies">Hobbies</a>
+<a href="#contact">Contact</a> 
     </nav>
   </header>
 
@@ -42,7 +48,7 @@
         </div>
       </div>
       <!-- TODO: replace the div below with <img class="avatar" src="profile.jpg" alt="P.N. Vaishnavi"> -->
-      <div class="avatar" role="img" aria-label="Profile photo placeholder"><b>PNV</b><small>Your photo here</small></div>
+      <img class="avatar" src="profile.jpeg" alt="P.N. Vaishnavi">
     </section>
 
     <section id="about" class="reveal">
@@ -67,6 +73,80 @@
       </ol>
     </section>
 
+    <section id="internships" class="reveal">
+  <h2>Internship Experience</h2>
+
+  <div class="grid">
+    <article class="glass card">
+      <h3>TNEB – IT & GIS Internship</h3>
+      <p class="status">Web Development and Database Management</p>
+
+      <p>
+        Worked on an Employee Email Mapping Software project
+        to manage employee information and email mappings
+        through a centralized database.
+      </p>
+
+      <ul class="tags">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>PHP / Python</li>
+        <li>SQL</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="grid">
+    <article class="glass card">
+      <h3>SkillSync Internship</h3>
+      <p class="status">Full Stack Developer</p>
+
+      <p>
+        Developed FreshNest, a Warehouse Management System
+        integrated with an e-commerce website. The project
+        focuses on managing warehouse products and inventory
+        while providing an online shopping interface for customers.
+      </p>
+
+      <ul class="tags">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>AI Chatbot Integration</li>
+        <li>E-Commerce Functionality</li>
+        <li>Expiry Date Tracking</li>
+      </ul>
+    </article>
+  </div>
+
+  <!-- Altruisty Internship -->
+<article class="glass card">
+  <h3>Altruisty Innovation Pvt Ltd Internship</h3>
+
+  <p class="status">Generative AI</p>
+
+  <p>
+    Developed SmartFlow, an AI-powered workflow automation
+    agent designed to simplify tasks through intelligent
+    email assistance, automated data analysis, and PDF
+    report generation. Integrated Gemini API to support
+    AI-driven workflow planning and execution.
+  </p>
+
+  <ul class="tags">
+    <li>Generative AI</li>
+    <li>AI Agent Development</li>
+    <li>Gemini API</li>
+    <li>Python</li>
+    <li>Streamlit</li>
+    <li>SQLite</li>
+    <li>Workflow Automation</li>
+    <li>PDF Report Generation</li>
+  </ul>
+</article>
+</section>
+
     <section id="skills" class="reveal">
       <h2>Technical Skills</h2>
       <div class="grid">
@@ -78,6 +158,44 @@
       </div>
     </section>
 
+    <section id="certifications" class="reveal">
+  <h2>Certifications</h2>
+
+  <div class="grid">
+    <article class="glass card">
+      <h3>Database and SQL</h3>
+      <p class="status">Infosys Springboard</p>
+      <p>Successfully completed the Database and SQL course, gaining foundational knowledge of SQL and database concepts.</p>
+    </article>
+
+    <article class="glass card">
+      <h3>HTML Essentials</h3>
+      <p class="status">Cisco Networking Academy</p>
+      <p>Successfully completed the HTML Essentials course through the Cisco Networking Academy program, gaining foundational knowledge of HTML and web page development.</p>
+    </article>
+
+    <article class="glass card">
+      <h3>Data Analytics</h3>
+      <p class="status">Value Added Course — Retech Solutions Pvt. Ltd.</p>
+      <p>Successfully completed a 30-hour Value Added Course in Data Analytics with an A grade, conducted by Retech Solutions Private Limited in association with Vel Tech Multi Tech Dr. Rangarajan Dr. Sakunthala Engineering College.</p>
+    </article>
+
+    <article class="glass card">
+      <h3>Microsoft Excel</h3>
+      <p class="status">Excel Certification</p>
+    </article>
+
+    <article class="glass card">
+  <h3>Introduction To Internet of Things (IoT)</h3>
+  <p class="status">NPTEL Certification</p>
+  <p>
+    Successfully completed the NPTEL course in Introduction To Internet of Things (IoT),
+    gaining knowledge of IoT concepts and technologies.
+  </p>
+</article>
+  </div>
+</section>
+   
     <section id="projects" class="reveal">
       <h2>Projects</h2>
       <div class="grid projects">
@@ -87,7 +205,7 @@
           <p>An AI-powered system that automates workflows, including email assistance, data analysis and PDF report generation.</p>
           <ul class="tags"><li>Python</li><li>Streamlit</li><li>Gemini API</li><li>SQLite</li></ul>
           <!-- TODO: when you have the URL, change this span to a link like FreshNest's -->
-          <span class="btn disabled">GitHub link coming soon</span>
+          <a class="btn primary" href="https://github.com/pnvaishu2006-maker/SmartFlow" target="_blank" rel="noopener">View on GitHub</a>
         </article>
         <article class="glass card">
           <h3>Employee Email Mapping</h3>
@@ -100,11 +218,57 @@
           <h3>FreshNest</h3>
           <p class="status">Warehouse Management System</p>
           <p>A warehouse management system paired with an online shopping interface.</p>
-          <ul class="tags"><li>Warehouse Management</li><li>Online Shopping</li></ul>
+          <ul class="tags">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>AI Chatbot Integration</li>
+        <li>E-Commerce Functionality</li>
+        <li>Expiry Date Tracking</li>
+      </ul>
           <a class="btn primary" href="https://github.com/pnvaishu2006-maker/FreshNest" target="_blank" rel="noopener">View on GitHub</a>
         </article>
       </div>
     </section>
+
+    <section id="contact" class="reveal">
+  <h2>Contact Me</h2>
+
+  <p>Have an internship opportunity or a project idea?
+    I'd be glad to hear from you.</p>
+
+  <div class="grid">
+
+    <a class="glass card"
+       href="mailto:pnvaishu2006@gmail.com">
+      <h3>✉ Email</h3>
+      <p>pnvaishu2006@gmail.com</p>
+    </a>
+
+    <a class="glass card"
+       href="https://github.com/pnvaishu2006-maker"
+       target="_blank"
+       rel="noopener noreferrer">
+      <h3>
+        <svg><use href="#i-github"/></svg>
+        GitHub
+      </h3>
+      <p>pnvaishu2006-maker</p>
+    </a>
+
+    <a class="glass card"
+       href="https://www.linkedin.com/in/vaishnavi-pn-7a108a3a5/"
+       target="_blank"
+       rel="noopener noreferrer">
+      <h3>
+        <svg><use href="#i-linkedin"/></svg>
+        LinkedIn
+      </h3>
+      <p>Vaishnavi PN</p>
+    </a>
+
+  </div>
+</section>
 
     <section id="hobbies" class="reveal">
       <h2>My Hobbies</h2>
@@ -114,22 +278,55 @@
     </section>
 
     <section id="contact" class="reveal">
-      <h2>Contact Me</h2>
-      <p>Have an internship opportunity or a project idea? I'd be glad to hear from you.</p>
-      <div class="grid">
-        <!-- TODO: add your email, e.g. href="mailto:you@example.com" -->
-        <a class="glass card" href="#" data-placeholder><h3>Email</h3><p>your.email@example.com</p></a>
-        <a class="glass card" href="https://github.com/pnvaishu2006-maker" target="_blank" rel="noopener"><h3><svg><use href="#i-github"/></svg> GitHub</h3><p>pnvaishu2006-maker</p></a>
-        <a class="glass card" href="#" data-placeholder><h3><svg><use href="#i-linkedin"/></svg> LinkedIn</h3><p>Profile link coming soon</p></a>
-      </div>
-    </section>
+  <h2>Contact Me</h2>
+
+  <p>Have an internship opportunity or a project idea?
+    I'd be glad to hear from you.</p>
+
+  <div class="grid">
+
+    <a class="glass card"
+       href="mailto:pnvaishu2006@gmail.com">
+      <h3>✉ Email</h3>
+      <p>pnvaishu2006@gmail.com</p>
+    </a>
+
+    <a class="glass card"
+       href="https://github.com/pnvaishu2006-maker"
+       target="_blank"
+       rel="noopener noreferrer">
+      <h3>
+        <svg><use href="#i-github"/></svg>
+        GitHub
+      </h3>
+      <p>pnvaishu2006-maker</p>
+    </a>
+
+    <a class="glass card"
+       href="https://www.linkedin.com/in/vaishnavi-pn-7a108a3a5/"
+       target="_blank"
+       rel="noopener noreferrer">
+      <h3>
+        <svg><use href="#i-linkedin"/></svg>
+        LinkedIn
+      </h3>
+      <p>Vaishnavi PN</p>
+    </a>
+
+  </div>
+</section>
   </main>
 
   <footer>
     <p>&copy; <span id="year">2027</span> P.N. Vaishnavi. All rights reserved.</p>
     <div class="socials">
       <a href="https://github.com/pnvaishu2006-maker" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
-      <a href="#" data-placeholder aria-label="LinkedIn (link coming soon)"><svg><use href="#i-linkedin"/></svg></a>
+      <a href="https://www.linkedin.com/in/vaishnavi-pn-7a108a3a5/"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="LinkedIn">
+  <svg><use href="#i-linkedin"/></svg>
+</a>
     </div>
   </footer>
   <script src="script.js"></script>

@@ -120,3 +120,38 @@ footer p, footer .socials { margin: 0; }
   html { scroll-behavior: auto; }
   *, *::before { animation: none !important; transition: none !important; }
 }
+img.avatar {
+  display: block;
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 50%;
+  border: 5px solid transparent;
+  background:
+    linear-gradient(#111735, #111735) padding-box,
+    var(--grad) border-box;
+  box-shadow: 0 0 80px rgba(130, 110, 255, .35);
+}
+/* Contact cards */
+#contact .grid > a {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  color: var(--text);
+}
+
+#contact .grid > a h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#contact .grid > a p {
+  overflow-wrap: anywhere;
+}
+
+#contact .grid > a:hover {
+  transform: translateY(-6px);
+  border-color: var(--purple);
+}
